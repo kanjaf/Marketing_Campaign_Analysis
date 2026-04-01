@@ -1,4 +1,10 @@
 # Marketing Performance & Budget Optimization Dashboard
+Problem: A marketing team is running campaigns across multiple paid channels, but leadership does not know which
+campaigns are truly profitable and which are wasting budget. The current decisions are based on traffic volume rather than
+financial efficiency. In this project, you will act as the marketing analyst responsible for evaluating campaign performance
+by calculating key KPIs such as CTR, conversion rate, CPA, ROAS, and ROI. Your task is to identify which channels
+generate efficient returns, which ones underperform, and how budget should be redistributed. The goal is to deliver a clear
+data-backed recommendation on where to scale, optimise, or cut spend to maximise marketing profitability.
 📊 Project Overview
 This project provides a comprehensive analysis of multi-channel marketing performance across the United States. By integrating Python for data orchestration and Power BI for advanced visualization, I transformed raw campaign data into a decision-making tool that identifies high-value customer segments and optimizes advertising spend.
 
