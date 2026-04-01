@@ -5,6 +5,7 @@ financial efficiency. In this project, you will act as the marketing analyst res
 by calculating key KPIs such as CTR, conversion rate, CPA, ROAS, and ROI. Your task is to identify which channels
 generate efficient returns, which ones underperform, and how budget should be redistributed. The goal is to deliver a clear
 data-backed recommendation on where to scale, optimise, or cut spend to maximise marketing profitability.
+
 📊 Project Overview
 This project provides a comprehensive analysis of multi-channel marketing performance across the United States. By integrating Python for data orchestration and Power BI for advanced visualization, I transformed raw campaign data into a decision-making tool that identifies high-value customer segments and optimizes advertising spend.
 
