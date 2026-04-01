@@ -37,3 +37,5 @@ Handle missing values (NaN and NaT) to prevent visual artifacts in Power BI.
 Validate data types for financial metrics.
 
 Generate high-density Seaborn heatmaps to cross-validate conversion clusters.
+<img width="965" height="751" alt="image" src="https://github.com/user-attachments/assets/0713b976-1479-41dd-9716-32c1f0ae8349" />
+
